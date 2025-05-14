@@ -35,7 +35,3 @@ try {
   - Ensure the packet class is available on both client and server.
 - **Large Packet Issues**:
   - Use compression and verify against `MAX_COMPRESSED_SIZE` (1MB default).
-
-## Next Steps
-- See [Examples](examples.md) for practical use cases.
-- Contribute improvements via [Contributing](contributing.md).
