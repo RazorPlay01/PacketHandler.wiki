@@ -3,7 +3,7 @@
 This guide explains how to integrate the Minecraft Networking API with Fabric clients.
 
 ## Setup
-Ensure the API is added as a dependency (see [Setup](setup.md)). In your `build.gradle`, include:
+Ensure the API is added as a dependency (see [Setup](https://github.com/RazorPlay01/PacketHandler/wiki/setup.md)). In your `build.gradle`, include:
 ```gradle
 dependencies {
     modImplementation 'net.fabricmc:fabric-api:0.92.0+1.20.5'
@@ -98,7 +98,3 @@ Send packets from the client to the server:
 ```java
 ClientPlayNetworking.send(new FabricCustomPayload(new MyPacket("Hello from client!")));
 ```
-
-## Next Steps
-- Explore [Examples](examples.md) for practical packet implementations.
-- Review [Best Practices](best-practices.md) for error handling.
