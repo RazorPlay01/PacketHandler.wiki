@@ -11,15 +11,14 @@ The **Minecraft Networking API** is a powerful library designed to simplify netw
 
 ## Getting Started
 To use the API, follow these steps:
-1. **Add the Dependency**: Import the API via JitPack (see [Setup](#setup)).
+1. **Add the Dependency**: Import the API via JitPack (see [Setup](https://github.com/RazorPlay01/PacketHandler/wiki/Setup)).
 2. **Register Packets**: Define and register custom packets.
 3. **Send/Receive Packets**: Use the API to communicate between server and client.
 
 ## Wiki Contents
-- [Setup](setup.md): Configure your project and add the API.
-- [Core Components](core-components.md): Understand `IPacket`, `PacketDataSerializer`, and more.
-- [Fabric Integration](fabric-integration.md): Use the API with Fabric clients.
-- [Paper Integration](paper-integration.md): Use the API with Paper servers.
-- [Examples](examples.md): Practical examples for creating and using packets.
-- [Best Practices](best-practices.md): Error handling and troubleshooting.
-- [Contributing](contributing.md): How to contribute to the API.
+- [Setup](https://github.com/RazorPlay01/PacketHandler/wiki/Setup): Configure your project and add the API.
+- [Fabric Integration](https://github.com/RazorPlay01/PacketHandler/wiki/Fabric-Integration): Use the API with Fabric clients.
+- [Paper Integration](https://github.com/RazorPlay01/PacketHandler/wiki/Paper-Integration): Use the API with Paper servers.
+- [Examples](https://github.com/RazorPlay01/PacketHandler/wiki/Examples): Practical examples for creating and using packets.
+- [Best Practices](https://github.com/RazorPlay01/PacketHandler/wiki/Best-Practices): Error handling and troubleshooting.
+- [Contributing](https://github.com/RazorPlay01/PacketHandler/wiki/Contributing): How to contribute to the API.
