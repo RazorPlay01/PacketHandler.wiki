@@ -81,7 +81,3 @@ public class ScorePacket implements IPacket {
     }
 }
 ```
-
-## Next Steps
-- Review [Best Practices](best-practices.md) for error handling and optimization.
-- Explore [Fabric Integration](fabric-integration.md) or [Paper Integration](paper-integration.md) for setup details.
