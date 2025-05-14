@@ -64,7 +64,3 @@ Alternatively, clone the API repository and include the `packet_handler` package
 git clone https://github.com/RazorPlay01/PacketHandler.git
 ```
 Copy the `com.github.razorplay.packet_handler` package into your project’s source directory.
-
-## Next Steps
-- Explore [Core Components](core-components.md) to understand the API’s building blocks.
-- Follow [Fabric Integration](fabric-integration.md) or [Paper Integration](paper-integration.md) for platform-specific setup.
