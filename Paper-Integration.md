@@ -3,7 +3,7 @@
 This guide explains how to integrate the Minecraft Networking API with Paper servers.
 
 ## Setup
-Add the API as a dependency via JitPack (see [Setup](setup.md)). For Maven:
+Add the API as a dependency via JitPack (see [Setup](https://github.com/RazorPlay01/PacketHandler/wiki/setup.md)). For Maven:
 ```xml
 <dependency>
     <groupId>com.github.RazorPlay01</groupId>
@@ -77,7 +77,3 @@ public class MyPlugin extends JavaPlugin {
     }
 }
 ```
-
-## Next Steps
-- See [Examples](examples.md) for practical packet implementations.
-- Review [Best Practices](best-practices.md) for error handling.
